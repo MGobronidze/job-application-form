@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>სამუშაო განაცხადი - ნიმუში</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="form-wrapper">
+        <header>
+            <h1>ვაკანსიის განაცხადი</h1>
+            <p>გთხოვთ, შეავსოთ ყველა ველი ყურადღებით</p>
+        </header>
+
+        <form action="#">
+            <fieldset>
+                <legend>პერსონალური ინფორმაცია</legend>
+                <div class="grid-row">
+                    <div class="field">
+                        <label for="fullname">სრული სახელი</label>
+                        <input type="text" id="fullname" name="fullname" placeholder="მაგ: გიორგი ბერიძე" required>
+                    </div>
+                    <div class="field">
+                        <label for="email">ელ-ფოსტა</label>
+                        <input type="email" id="email" name="email" placeholder="giorgi@example.com" required>
+                    </div>
+                </div>
+                
+                <div class="grid-row">
+                    <div class="field">
+                        <label for="phone">ტელეფონი</label>
+                        <input type="tel" id="phone" name="phone" placeholder="599 00 00 00">
+                    </div>
+                    <div class="field">
+                        <label for="portfolio">პორტფოლიოს ლინკი</label>
+                        <input type="url" id="portfolio" name="portfolio" placeholder="https://mywork.com">
+                    </div>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>გამოცდილება და გრაფიკი</legend>
+                
+                <div class="field">
+                    <label>რომელ ტექნოლოგიებს ფლობთ? (Checkboxes)</label>
+                    <div class="checkbox-group">
+                        <label><input type="checkbox" name="skill" value="html"> HTML/CSS</label>
+                        <label><input type="checkbox" name="skill" value="js"> JavaScript</label>
+                        <label><input type="checkbox" name="skill" value="react"> React</label>
+                    </div>
+                </div>
+
+                <div class="field">
+                    <label>სასურველი სამუშაო გრაფიკი (Radios)</label>
+                    <div class="radio-group">
+                        <label><input type="radio" name="schedule" value="full"> სრული განაკვეთი</label>
+                        <label><input type="radio" name="schedule" value="remote"> დისტანციური</label>
+                    </div>
+                </div>
+
+                <div class="field">
+                    <label for="level">ინგლისურის დონე</label>
+                    <select id="level" name="level">
+                        <option value="b1">B1 - Intermediate</option>
+                        <option value="b2">B2 - Upper Intermediate</option>
+                        <option value="c1">C1 - Advanced</option>
+                    </select>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>დამატებითი მასალა</legend>
+                <div class="field">
+                    <label for="cv">ატვირთეთ CV (მხოლოდ PDF)</label>
+                    <input type="file" id="cv" name="cv" accept=".pdf">
+                </div>
+                
+                <div class="field">
+                    <label for="message">რატომ უნდა აგირჩიოთ თქვენ?</label>
+                    <textarea id="message" name="message" rows="4" placeholder="მოგვიყევით თქვენს შესახებ..."></textarea>
+                </div>
+            </fieldset>
+
+            <button type="submit" class="submit-btn">განაცხადის გაგზავნა</button>
+        </form>
+    </div>
+
+</body>
+</html>
